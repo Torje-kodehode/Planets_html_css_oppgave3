@@ -1,10 +1,10 @@
-/*Global reset-Null coordinates  */
+/* Global reset - Null coordinates */
 
 * {
   box-sizing: border-box;
 }
 
-/* Root: global design parameters.Non negotiables */
+/* Root: global design parameters. Non negotiables */
 
 :root {
   /* color-scheme */
@@ -32,6 +32,10 @@
   --space-large: 2rem;
   --space-section: 5rem;
 
+  /* Half-section paragraph proportions */
+
+  --half-section-paragraph-max-width: 45ch;
+
   /* Global distance between content and screen edge */
 
   --page-padding: 2rem;
@@ -58,7 +62,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* global body parameters*/
+/* global body parameters */
 
 body {
   margin: 0;
@@ -345,7 +349,11 @@ nav {
   gap: var(--space-large);
 }
 
-/* Shared section text */
+/* Shared section text
+   MAINTENANCE NOTE:
+   Standard padding creates consistent internal spacing
+   for text placed inside half-section layouts.
+*/
 
 .section-text {
   display: flex;
@@ -354,6 +362,8 @@ nav {
   justify-content: center;
 
   gap: var(--space-medium);
+
+  padding: var(--space-large);
 }
 
 .section-text h3 {
@@ -363,6 +373,8 @@ nav {
 }
 
 .section-text p {
+  max-width: var(--half-section-paragraph-max-width);
+
   margin: 0;
 
   color: var(--color-text-muted);
@@ -502,7 +514,11 @@ nav {
   z-index: 2;
 }
 
-/* Section 1 - Right half */
+/* Section 1 - Right half
+   MAINTENANCE NOTE:
+   Uses the same internal padding as other half-section
+   text areas for consistent alignment.
+*/
 
 .section1-text {
   display: flex;
@@ -511,6 +527,8 @@ nav {
   justify-content: center;
 
   gap: var(--space-medium);
+
+  padding: var(--space-large);
 
   min-width: 0;
 }
@@ -522,6 +540,8 @@ nav {
 }
 
 .section1-text p {
+  max-width: var(--half-section-paragraph-max-width);
+
   margin: 0;
 
   color: var(--color-text-muted);
@@ -530,6 +550,7 @@ nav {
 }
 
 /* Section 2 */
+
 /* Section 2 - embedded video */
 
 .section2 .video-placeholder {
@@ -542,7 +563,6 @@ nav {
 
   border-radius: var(--radius-large);
 }
-
 
 /* Video fills its Flexbox container */
 
