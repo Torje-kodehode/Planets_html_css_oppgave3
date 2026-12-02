@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!doctype html>
 <html lang="en">
   <head>
@@ -202,3 +203,158 @@
     </footer>
   </body>
 </html>
+=======
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Planetarium</title>
+
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header / main navigation -->
+    <header>
+      <nav>
+        <!--
+          MAINTENANCE NOTE:
+          Main site logo. Display size is controlled in style.css
+          through #nav-logo img.
+        -->
+        <a href="#home" id="nav-logo">
+          <img src="images/LogoNPI.png" alt="Norsk Planetariums Institutt" />
+        </a>
+
+        <!--
+          Navigation links point to section IDs.
+          Smooth scrolling is controlled through html in style.css.
+        -->
+        <div id="nav-btns">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#planets">Planets</a></li>
+            <li><a href="#discover">Discover</a></li>
+            <li><a href="#earth">Earth</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!--
+        Hero section
+
+        MAINTENANCE NOTE:
+        The hero background image is defined in style.css.
+        Change the image path under .hero if the image is replaced.
+      -->
+      <section id="home" class="hero" aria-label="Planetarium and planets">
+        <div class="hero-left">
+          <h1>EXPLORE SPACE</h1>
+        </div>
+
+        <div class="hero-right">
+          <p>Discover planets, distant worlds and the mysteries of space.</p>
+
+          <a href="#planets" class="btn">Explore planets</a>
+        </div>
+      </section>
+
+      <!-- Section 1 -->
+      <section id="planets" class="section1">
+        <h2>Planets</h2>
+
+        <div class="section-layout">
+          <div class="section-image">
+            <img src="images/planet_1.webp" alt="Venus" />
+          </div>
+
+          <div class="section-text">
+            <h3>Our neighbouring worlds</h3>
+
+            <p>
+              Learn more about the planets closest to Earth and the different
+              environments found throughout the solar system.
+            </p>
+          </div>
+
+          <div class="section-image">
+            <img src="images/planet_2.webp" alt="Mercury" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2 -->
+      <section id="discover" class="section2">
+        <h2>Discover more</h2>
+
+        <div class="section-layout">
+          <div class="video-placeholder">
+            <!--
+              MAINTENANCE NOTE:
+              Replace this placeholder with an image, video or iframe
+              when the final media source has been selected.
+            -->
+            <p>Video or media placeholder</p>
+          </div>
+
+          <div class="section-text">
+            <h3>A closer look at the universe</h3>
+
+            <p>
+              Explore astronomical observations, planetary systems and the
+              scientific tools used to study the universe.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3 -->
+      <section id="earth" class="section3">
+        <h2>Earth</h2>
+
+        <div class="section-layout">
+          <div class="section-text">
+            <h3>Our place in space</h3>
+
+            <p>
+              Earth is one part of a much larger planetary system. Explore the
+              planet from different perspectives and compare it with other
+              worlds.
+            </p>
+          </div>
+
+          <div class="section-image">
+            <img src="images/planet_3.webp" alt="Earth viewed from space" />
+          </div>
+
+          <div class="section-image">
+            <img src="images/planet_4.webp" alt="A second view of Earth" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p>Norsk Planetariums Institutt</p>
+
+        <ul class="footer-links">
+          <li>
+            <a href="mailto:hello@example.com">Email us</a>
+          </li>
+
+          <li>
+            <a href="#home">Back to top</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
+>>>>>>> 62076d7e71afcc224f02586c9d1d252a1368c916
